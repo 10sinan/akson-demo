@@ -1,1 +1,1 @@
-module.exports = { title: 'Akson Demo', label: 'main', bg: '#0a0a0a', fg: '#ffffff' };
+module.exports = { title: 'Akson Demo', label: 'bozuk-surum', bg: '#0a0a0a', fg: '#ffffff' };

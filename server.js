@@ -1,3 +1,6 @@
+// Bilerek bozuk: Akson'da eski surume donmeyi gostermek icin.
+throw new Error('Ayar dosyasi okunamadi');
+
 const fs = require('fs');
 const http = require('http');
 const path = require('path');
